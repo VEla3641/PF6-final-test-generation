@@ -21,7 +21,7 @@ def dish_fetch(num):
 
 
 def main():
-    print("\n===== MENU DE COMIDA COLOMBIANA =====")
+    print("\nMENU DE COMIDA COLOMBIANA ")
     print("1. Bandeja paisa")
     print("2. Sancocho Antioqueño")
     print("3. Ajiaco Santafereño")
@@ -42,7 +42,7 @@ def main():
     resultado = dish_fetch(int(opcion))
 
     if resultado:
-        print("\n===== INFORMACION DEL PLATO =====")
+        print("\nINFORMACION DEL PLATO")
         print("Nombre:", resultado.get("name", "No disponible"))
         print("Descripción:", resultado.get("description", "No disponible"))
         print("Ingredientes:", resultado.get("ingredients", "No disponibles"))
